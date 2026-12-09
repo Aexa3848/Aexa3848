@@ -46,21 +46,21 @@
 ---
 
 <!-- Арт персонажа справа: замени assets/character.png на своё фото -->
-<img align="right" src="./assets/character.png" width="295" alt="Character" />
+<img align="right" src="./assets/character.png" width="38%" alt="Character" />
 
 <p align="left">
-  <img src="https://count.getloli.com/@Aexa3848?name=Aexa3848&theme=moebooru&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile Views" width="270" />
+  <img src="https://count.getloli.com/@Aexa3848?name=Aexa3848&theme=moebooru&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile Views" width="44%" />
 </p>
 
 <p align="left">
   <a href="https://github.com/Aexa3848">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=Aexa3848&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=a371f7&icon_color=58a6ff&text_color=c9d1d9&ring_color=a371f7" alt="Aexa's GitHub Stats" width="465" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=Aexa3848&show_icons=true&bg_color=0d1117&border_color=30363d&title_color=a371f7&icon_color=58a6ff&text_color=c9d1d9&ring_color=a371f7" alt="Aexa's GitHub Stats" width="58%" />
   </a>
 </p>
 
 <p align="left">
   <a href="https://github.com/Aexa3848">
-    <img src="https://streak-stats.demolab.com?user=Aexa3848&background=0d1117&border=30363d&stroke=30363d&ring=a371f7&fire=58a6ff&currStreakNum=c9d1d9&sideNums=a371f7&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" alt="Aexa's GitHub Streak" width="465" />
+    <img src="https://streak-stats.demolab.com?user=Aexa3848&background=0d1117&border=30363d&stroke=30363d&ring=a371f7&fire=58a6ff&currStreakNum=c9d1d9&sideNums=a371f7&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" alt="Aexa's GitHub Streak" width="58%" />
   </a>
 </p>
 

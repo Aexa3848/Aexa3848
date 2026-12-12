@@ -80,6 +80,15 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aexa3848&theme=github_dark" alt="Contribution Graph" width="100%" />
 </p>
 
+<!-- Анимация змейки по графу активности (обновляется автоматически через .github/workflows/snake.yml) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aexa3848/Aexa3848/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aexa3848/Aexa3848/output/github-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Aexa3848/Aexa3848/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
 ---
 
 <h3 align="center">⚔️ Languages • Frameworks • Tools ⚔️</h3>

@@ -56,7 +56,7 @@
 <img align="right" src="./assets/character.png" width="38%" alt="Character" />
 
 <p align="left">
-  <img src="https://count.getloli.com/@Aexa3848?name=Aexa3848&theme=moebooru&padding=5&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile Views" width="44%" />
+  <img src="./assets/katana-strip.png" alt="Sumi-e Katana" width="58%" />
 </p>
 
 <p align="left">

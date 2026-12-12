@@ -12,7 +12,7 @@
 <!-- Анимированный заголовок (Typing SVG) -->
 <p align="center">
   <a href="https://github.com/Aexa3848">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=540&height=34&lines=Full-Stack+Developer+%E2%80%A2+Creative+Builder;Building+sonara-app+%26+stayfind;Invincible+under+the+heavens+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=540&height=34&lines=Full-Stack+Developer+%E2%80%A2+Creative+Builder;Building+qwen4-studio+%26+stayfind;Invincible+under+the+heavens+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
   </a>
 </p>
 
@@ -43,7 +43,7 @@
 | :--- | :--- |
 | 🎓 **Role** | Developer • Builder |
 | 📍 **Location** | Earth 🌍 |
-| 🚀 **Currently building** | [**sonara-app**](https://github.com/Aexa3848/sonara-app) & [**stayfind**](https://github.com/Aexa3848/stayfind) |
+| 🚀 **Currently building** | [**qwen4-studio**](https://github.com/Aexa3848/qwen4-studio) & [**stayfind**](https://github.com/Aexa3848/stayfind) |
 | 💻 **Environment** | Windows • VS Code • Git |
 | ⚡ **Love to** | Code / Design / Music / Create |
 | 🌐 **Languages** | RU 🇷🇺 • EN 🇬🇧 |
@@ -112,8 +112,8 @@
 <h3 align="center">⚡ Featured Projects ⚡</h3>
 
 <p align="center">
-  <a href="https://github.com/Aexa3848/sonara-app">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Aexa3848&repo=sonara-app&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=a371f7&text_color=8b949e" alt="sonara-app" width="48%" />
+  <a href="https://github.com/Aexa3848/qwen4-studio">
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Aexa3848&repo=qwen4-studio&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=a371f7&text_color=8b949e" alt="qwen4-studio" width="48%" />
   </a>
   <a href="https://github.com/Aexa3848/stayfind">
     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Aexa3848&repo=stayfind&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=a371f7&text_color=8b949e" alt="stayfind" width="48%" />
@@ -130,7 +130,7 @@
 
 | Area | Focus |
 | :--- | :--- |
-| 🛠️ **Building** | Shipping features for `sonara-app` & `stayfind` |
+| 🛠️ **Building** | Shipping features for `qwen4-studio` & `stayfind` |
 | 📈 **Habit** | Daily commits & clean architecture |
 | 🎯 **Open to** | Interesting pet-projects, tools & collabs |
 

@@ -96,9 +96,9 @@
   <text x="248" y="92" class="val">@Aexa3848  (Aexa)</text>
 
   <text x="148" y="114" class="key">projects</text>
-  <text x="248" y="114" class="accent">sonara-app</text>
-  <text x="333" y="114" class="dim">•</text>
-  <text x="348" y="114" class="accent">stayfind</text>
+  <text x="248" y="114" class="accent">qwen4-studio</text>
+  <text x="349" y="114" class="dim">•</text>
+  <text x="364" y="114" class="accent">stayfind</text>
 
   <text x="148" y="136" class="key">stack</text>
   <text x="248" y="136" class="val">Python • TypeScript • React • Node.js • Docker</text>

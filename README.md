@@ -9,6 +9,13 @@
   Hi, I'm <a href="https://github.com/Aexa3848">Aexa</a>!
 </h2>
 
+<!-- Анимированный заголовок (Typing SVG) -->
+<p align="center">
+  <a href="https://github.com/Aexa3848">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1100&color=58A6FF&center=true&vCenter=true&width=540&height=34&lines=Full-Stack+Developer+%E2%80%A2+Creative+Builder;Building+sonara-app+%26+stayfind;Invincible+under+the+heavens+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
+  </a>
+</p>
+
 <!-- Соцсети (подставь свои ссылки или убери лишние) -->
 <p align="center">
   <a href="https://t.me/your_telegram" target="_blank">
@@ -113,8 +120,39 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Aexa3848&theme=github_dark&utcOffset=3" alt="Productive Time" width="52%" />
+</p>
+
+<details align="center">
+  <summary><b>⚔️ Current Focus &amp; Goals (click to expand)</b></summary>
+  <br />
+
+| Area | Focus |
+| :--- | :--- |
+| 🛠️ **Building** | Shipping features for `sonara-app` & `stayfind` |
+| 📈 **Habit** | Daily commits & clean architecture |
+| 🎯 **Open to** | Interesting pet-projects, tools & collabs |
+
+</details>
+
 ---
+
+<!-- Кастомная анимированная терминал-карточка -->
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Aexa Terminal Status" width="100%" />
+</p>
+
+<!-- Кастомная SVG-цитата в стиле Vagabond -->
+<p align="center">
+  <img src="./assets/quote.svg" alt="Vagabond Quote" width="100%" />
+</p>
 
 <p align="center">
   <sub>Made with 💙 by <a href="https://github.com/Aexa3848">Aexa</a></sub>
+</p>
+
+<!-- Анимированная волна-футер -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:a371f7&height=95&section=footer" width="100%" alt="Footer Wave" />
 </p>
